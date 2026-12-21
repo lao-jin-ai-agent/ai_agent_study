@@ -6,7 +6,7 @@ import {
 } from "./llm.js";
 
 import {
-    creatPlan
+    createPlan
 } from "./planner.js";
 
 import {
@@ -31,7 +31,7 @@ async function runAgent(input) {
     const retryNum = 5;
     for (let i = 0; i < retryNum; i++) {
         // 根据用户需求和之前的执行结果制定计划
-        const plan = await creatPlan(input, results);
+        const plan = await createPlan(input, results);
 
         console.log("Agent 制定的任务计划：", JSON.stringify(plan, null, 2));
 

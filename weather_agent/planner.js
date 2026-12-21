@@ -5,7 +5,7 @@ import {
 import {chatWithModel} from "./llm.js";
 
 // 创建计划
-export async function creatPlan(input, results = []) {
+export async function createPlan(input, results = []) {
     const toolDescriptions = tools.map(item => {
         const tool = item.function;
         return `
